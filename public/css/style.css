@@ -22,11 +22,13 @@ body {
     margin: 0 10px;
     color: white;
     background-color: red;
-    height: 40px !important;
     width: auto;
     border: none;
     cursor: pointer;
     margin-top: 10px;
+    font-size: 20px;
+    border-radius: 8px;
+    padding: 12px;
 
     p {
         margin: 0;
@@ -40,7 +42,9 @@ body {
     border: none;
     background-color: green;
     cursor: pointer;
-    height: 40px;
+    font-size: 20px;
+    border-radius: 8px;
+    padding: 12px;
 
     p {
         margin: 0;
